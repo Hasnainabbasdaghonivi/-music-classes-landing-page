@@ -1,0 +1,148 @@
+* {
+  margin: 0%;
+  padding: 0%;
+}
+.nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 500px;
+  height: 60px;
+}
+.elem {
+  display: flex;
+  gap: 30px;
+}
+.nav,
+a {
+  text-decoration: none;
+  color: rgb(95, 97, 94);
+  /* font-weight: bold; */
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+.child1 {
+  border-width: 30px;
+  border-style: solid;
+  border-color: #f1c50e;
+  height: 100px;
+  width: 100px;
+  border-radius: 50%;
+  position: absolute;
+  top: 120px;
+  left: 400px;
+  z-index: -1;
+}
+.child3 {
+  border-width: 2px;
+  border-style: solid;
+  border-color: #f1c50e;
+  height: 290px;
+  width: 350px;
+  position: absolute;
+  left: 500px;
+  top: 200px;
+  background-color: white;
+}
+.text {
+  text-align: center;
+  justify-content: center;
+}
+.text,
+h3 {
+  margin-top: 10px;
+}
+button {
+  color: white;
+  background-color: black;
+  height: 25px;
+  width: 100px;
+}
+.child2 {
+  background-color: #f1c50e;
+  height: 250px;
+  width: 380px;
+  position: absolute;
+  top: 350px;
+  left: 650px;
+}
+.area {
+  /* border-width: 2px;
+  border-style: solid; */
+  height: 330px;
+  width: 250px;
+  position: absolute;
+  top: 530px;
+  left: 450px;
+}
+.image img {
+  padding: 5px;
+  background-color: #f1c50e;
+  height: 180px;
+  width: 100%;
+}
+
+.text_area p {
+  width: 250px;
+  padding-left: 15px;
+  text-align: left;
+}
+.pic_area2 {
+  height: 350px;
+  width: 200px;
+  position: absolute;
+  top: 460px;
+  left: 760px;
+}
+.img2 img {
+  padding: 10px;
+  background-color: white;
+  height: 210px;
+  width: 90%;
+}
+.text_area2 {
+  text-align: center;
+  justify-content: center;
+}
+.text_area2 p {
+  width: 250px;
+  padding-left: 15px;
+  text-align: left;
+}
+.bulits {
+  height: 100px;
+  position: relative;
+  top: 850px;
+}
+.b1_handle {
+  height: 80px;
+  width: 450px;
+  position: absolute;
+  right: 0;
+  display: flex;
+  gap: 25px;
+}
+.b1 {
+  background-color: #f1c50e;
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+}
+.footer {
+  background-color: #333333;
+  height: 160px;
+  width: 100%;
+  position: relative;
+  top: 830px;
+}
+.content {
+  height: 50px;
+  width: 300px;
+  position: absolute;
+  left: 530px;
+  top: 20px;
+}
+.content,
+#clr {
+  text-align: center;
+  color: white;
+}
